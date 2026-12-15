@@ -6,6 +6,8 @@
 
 *Wazifa* (وظيفة) is Arabic for "job". It is a MENA job search assistant for job seekers in Egypt, Saudi Arabia, the UAE, the Gulf and the Levant, and for expats looking for work in the region.
 
+**Do I need a folder first?** No. Open Claude Code anywhere and say "set up my job search". It asks once where to keep your files (default: a `job-search` folder in your home folder) and creates your profile, master CV, story bank and tracker there. If you open Claude Code inside a folder that already holds your job search, it uses that one.
+
 ## Easiest way: give your AI the link
 
 Paste this into Claude Code (the terminal, the desktop app or claude.ai/code):
