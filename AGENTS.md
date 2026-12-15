@@ -1,4 +1,4 @@
-# mena-job-search: instructions for any AI assistant
+# Wazifa (MENA job search): instructions for any AI assistant
 
 This repository is a job search method for Egypt and the Middle East, written as Agent Skills (plain Markdown). It works in Claude Code and Claude (as a plugin or uploaded skills), and in any assistant that can read files: ChatGPT projects, Codex, Gemini CLI, Cursor and others.
 

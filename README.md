@@ -1,8 +1,10 @@
-# mena-job-search
+# Wazifa (وظيفة): AI job search for Egypt and the Middle East
 
 **An AI job search assistant built for Egypt and the Middle East.** It finds jobs on the boards people here actually use, tells you honestly if a job fits, builds an ATS-safe CV in English or Arabic for each job, writes the messages, prepares you for the interview and the salary talk, and tracks everything. You stay in control: it never applies, sends or pays anything without your yes.
 
 [العربية](README.ar.md)
+
+*Wazifa* (وظيفة) is Arabic for "job". It is a MENA job search assistant for job seekers in Egypt, Saudi Arabia, the UAE, the Gulf and the Levant, and for expats looking for work in the region.
 
 ## Why another one
 Tools like career-ops are excellent, but they are built around the US and European market and mostly around tech roles. Job hunting in Cairo, Riyadh or Dubai has its own rules:
@@ -38,7 +40,7 @@ Scripts in `skills/tailor-cv/scripts/`:
 **Claude Code**
 ```
 /plugin marketplace add itsmahmoodfathi/plugins
-/plugin install mena-job-search@itsmahmoodfathi
+/plugin install wazifa@itsmahmoodfathi
 ```
 Update later with `/plugin marketplace update itsmahmoodfathi`.
 

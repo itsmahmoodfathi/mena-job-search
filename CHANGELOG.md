@@ -1,5 +1,8 @@
 # Changelog
 
+## Renamed (2026-12-15)
+- Plugin and repository renamed from mena-job-search to wazifa. Install with `/plugin install wazifa@itsmahmoodfathi`. The old GitHub link forwards here.
+
 ## 0.1.0 (2026-12-15)
 - First version: 9 skills (job-search-setup, find-jobs, evaluate-job, tailor-cv, outreach, interview-and-offer, track-applications, apply-to-job, mena-market-guide).
 - Market notes for Egypt, Saudi Arabia, the UAE, the wider Gulf and Levant; board list; red-flag list.
