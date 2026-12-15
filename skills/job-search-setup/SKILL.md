@@ -8,8 +8,8 @@ description: Sets up a personal job search workspace (profile, master CV, claims
 The plugin holds the method. The user's data lives in their own workspace folder, never inside the plugin folder (plugin updates replace it).
 
 ## Find or create the workspace
-1. Look for a folder that holds both `AGENTS.md` and `profile/PROFILE.md`: first the current folder, then `./job-search`, then `~/job-search`. If found, read `AGENTS.md` and stop here unless the user wants to update the profile.
-2. If none, ask once where to create it (default `~/job-search`). In a chat without file access (for example a Claude or ChatGPT project), use the project's files instead: create the same files as project knowledge or as downloadable files, and tell the user to add them to the project.
+1. Look for a folder that holds both `AGENTS.md` and `profile/PROFILE.md`: first the current folder, then `./wazifa`, then `~/wazifa`, then `~/job-search`. If found, read `AGENTS.md` and stop here unless the user wants to update the profile.
+2. If none, create it yourself without asking: the current folder only if it is empty or the user said "here", otherwise `~/wazifa` (if the user named another place, use that). Tell the user the path in one line; they can move it later. In a chat without file access (for example a Claude or ChatGPT project), use the project's files instead: create the same files as project knowledge or as downloadable files, and tell the user to add them to the project.
 3. Copy every file from this skill's `templates/` folder into the workspace, keeping the folder structure.
 
 ## Fill the profile
@@ -25,7 +25,8 @@ The plugin holds the method. The user's data lives in their own workspace folder
 Reply with:
 1. What was created (one line per file).
 2. The open questions, numbered, each answerable in one line.
-3. Next step: "Say `find jobs` to run the first search, or paste a job link to check one."
+3. Where the workspace lives and how to come back: "Next time, open Claude Code in `<folder>`" (Terminal: `cd <folder> && claude`; desktop app: choose that folder when you start a session).
+4. Next step: "Say `find jobs` to run the first search, or paste a job link to check one."
 
 ## Privacy
 - Never upload the workspace to a public place. Recommend a private folder or a private repository.
