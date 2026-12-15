@@ -2,6 +2,18 @@
 
 **مساعد ذكاء اصطناعي للبحث عن وظيفة، مصمم لمصر والشرق الأوسط.** يدوّر على الوظائف في المواقع اللي الناس هنا بتستخدمها فعلًا، يقولك بصراحة الوظيفة مناسبة ولا لأ، يعمل CV مخصص لكل وظيفة بالعربي أو الإنجليزي ويعدّي من الـ ATS، يكتب الرسائل، يجهزك للإنترفيو وللكلام في المرتب، ويتابع كل حاجة. القرار دايمًا في إيدك: مفيش تقديم ولا إرسال ولا دفع من غير موافقتك.
 
+## أسهل طريقة: ادّي الـ AI اللينك
+
+الصق ده في Claude Code:
+```
+نزّلي البلجن ده: https://github.com/itsmahmoodfathi/wazifa
+```
+Claude هيقرا الصفحة وينزّله لوحده. بعدها افتح session جديدة وقول "set up my job search" أو "جهّزلي البحث عن شغل".
+
+بتستخدم claude.ai أو ChatGPT؟ نزّل الملفات من [آخر Release](https://github.com/itsmahmoodfathi/wazifa/releases/latest):
+- claude.ai: Plugins ثم Add ثم Upload plugin، واختار wazifa-plugin.zip.
+- ChatGPT: Skills ثم Create ثم Upload from your computer، واختار zip لكل skill.
+
 ## ليه مش career-ops؟
 career-ops أداة ممتازة، لكنها مبنية على سوق أمريكا وأوروبا ووظائف التكنولوجيا غالبًا. هنا الوضع مختلف:
 - **المواقع المحلية:** Wuzzuf وForasna وBayt وNaukriGulf وGulfTalent وLinkedIn وصفحات التوظيف في الشركات، بالعربي والإنجليزي.
