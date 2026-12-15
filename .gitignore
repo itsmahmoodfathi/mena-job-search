@@ -1,0 +1,12 @@
+# Never publish a real job search. Your workspace lives outside this repository.
+# generated CV files in the sample
+*.pyc
+.DS_Store
+.privacy-denylist
+/applications/
+/job-search/
+/profile/
+__pycache__/
+dist/
+examples/**/*.docx
+examples/**/*.pdf
